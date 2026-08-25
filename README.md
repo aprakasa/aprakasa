@@ -1,6 +1,6 @@
 # Hi There, nice to meet you 👋
 
-I'm a Self-taught engineer 🤓, currently living in Bandung, Indonesia.
+I'm a self-taught engineer currently living in Bandung, Indonesia, and recently went back to school to pursue a law degree.
 
 ### Current Development Stack
 
